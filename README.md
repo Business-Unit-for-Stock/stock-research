@@ -44,6 +44,9 @@
 AKShare、Baostock 和 yfinance；网页源必须先完成 robots、访问范围、日期证据、授权和数据
 再分发审查，TradingView 等候选源不能直接进入生产。
 
+历史企业盈利榜单研究见[《财富》中国500强最赚钱公司历史数据](docs/fortune-china-500-profit-rankings.md)；
+榜单年份、利润所属财年、币种和企业范围须分别记录，不能直接混合比较。
+
 ## 快速开始
 
 ```powershell
