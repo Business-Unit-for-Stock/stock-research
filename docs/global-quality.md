@@ -2,6 +2,9 @@
 
 ## 事件研究索引
 
+- [行业周期发现](cycle-discovery.md)：供需拐点、复苏评分与历史验证。
+- [恒力重工与松发股份](cases/hengli-songfa.md)：困境资产收购、造船周期与集团资产注入。
+
 - [DeepSeek 与国产 GPU 上市](cases/ai-repricing.md)：技术降本、产业利润转移、恐慌错杀及 IPO 估值消化。
 - [流动性冲击与补仓复核](cases/liquidity-review.md)：美元和黄金同涨、A 股市场广度、中洲控股现金流压力测试。
 
